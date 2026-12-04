@@ -180,7 +180,7 @@ if ($thisMonth) {
 
         <p>
             Code at
-            <a href="https://github.com/netresearch/timalytics">timalytics</a>.
+            <a href="https://github.com/lufox-digital/timalytics">timalytics</a>.
         </p>
 
 <?php if ($pmRowThisMonth === false && $plusminusHours !== null && (date('m') != $month || date('Y') != $year)) { ?>

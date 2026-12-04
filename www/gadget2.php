@@ -15,7 +15,7 @@ echo <<<XML
 <Module>
   <ModulePrefs title="Auswertung Timetracker"
     author="Christian Weiske"
-    author_email="christian.weiske@netresearch.de"
+    author_email="christian.weiske@lufox.de"
     description="Zeigt die Monatsübersicht des Timetrackers an"
     height="230"
   >
