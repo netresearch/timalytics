@@ -8,7 +8,7 @@ Requirements
 ============
 
 Netresearch Timetracker installation.
-- https://github.com/netresearch/timetracker
+- https://github.com/lufox-digital/timetracker
 
 Installation
 ============
